@@ -28,6 +28,7 @@ The full history is in the [progress log](docs/log/README.md) and decisions are 
 
 | Date | Milestone |
 | --- | --- |
+| 1 December 2026 | Home page simplified from eight sections to five. |
 | 1 December 2026 | Questions page added: every answer on the site in one place, for search and AI answer tools. |
 | 27 November 2026 | Google Business Profile verified and linked from the site’s structured data. |
 | 27 November 2026 | SEO and GEO tune-up: About page, questions on every trade page, crawlable form markup fixed, first search baseline recorded. |
