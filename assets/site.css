@@ -41,7 +41,9 @@ section{padding:4.5rem 0}
 /* hero */
 .hero{padding:3rem 0 4rem}
 .hero .wrap{display:grid;gap:3rem;align-items:center}
-@media(min-width:60rem){.hero .wrap{grid-template-columns:1.15fr .85fr}.hero{padding:5rem 0 5.5rem}}
+@media(min-width:60rem){.hero .wrap{grid-template-columns:1.15fr .85fr}.hero{padding:5rem 0 5.5rem}.hero.solo .wrap{grid-template-columns:1fr}}
+.hero.solo h1{max-width:52rem}
+.hero.solo .lead{max-width:40rem}
 .hero h1{font-size:clamp(2.3rem,6.4vw,4rem);line-height:1.04;margin:0 0 1.25rem}
 .hero .lead{font-size:1.18rem;color:var(--muted);max-width:33rem;margin:0 0 2rem}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}

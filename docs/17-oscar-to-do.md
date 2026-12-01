@@ -29,6 +29,8 @@ Things only Oscar can do, in order. Agents: keep this list current. Tick items o
 
 ## Later
 
+- [ ] Ask Google and Bing to read the new pages: in Search Console, paste each new address (/about/, /questions/, /trades/scaffolders/ and the town pages) into the top search bar and press Request indexing; in Bing Webmaster Tools, use URL Submission with the same addresses
+
 - [ ] Ask the client from the free job for a Google review, using the review link from the Business Profile. Their honest words, no reward
 
 - [ ] Ask real clients for Google reviews after real jobs, following the [review requests guide](https://pillionweb.co.uk/guides/how-google-review-requests-work/). Send any reviews meant for the site with the reviewer's permission
