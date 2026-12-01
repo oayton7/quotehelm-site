@@ -4,7 +4,7 @@ How to tell whether search and AI visibility are improving for Pillion Web. It f
 
 ## What is on the site
 
-- Home, prices, contact, an About page (who runs Pillion Web, with AboutPage, Person and FAQ structured data), seven trade pages (including scaffolders) and six town pages (Chichester, Bognor Regis, Worthing, Brighton, Portsmouth, Southampton), each with a unique title, description, canonical URL and accurate structured data. Town and all seven trade pages use question headings with the answer first, and FAQ structured data that matches the visible questions.
+- Home, prices, contact, a Questions page (`/questions/`: every question answered on the site, deduplicated, each with its short answer and a link to the source page), an About page (who runs Pillion Web, with AboutPage, Person and FAQ structured data), seven trade pages (including scaffolders) and six town pages (Chichester, Bognor Regis, Worthing, Brighton, Portsmouth, Southampton), each with a unique title, description, canonical URL and accurate structured data. Town and all seven trade pages use question headings with the answer first, and FAQ structured data that matches the visible questions.
 - Structured data names the business as Pillion Web with Quotehelm as the alternate (previous) name.
 - `llms.txt` summarises the services, prices and pages in plain text.
 - Guides at `/guides/` answer buyer questions: missed enquiries, checking business details on Google, what a trades website costs, what a quote form does for a scaffolder, what Pillion Web costs, how Google review requests work, and what AI chat can and cannot do. Each guide has article and breadcrumb structured data and a named author.
